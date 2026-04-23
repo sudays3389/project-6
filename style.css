@@ -177,3 +177,119 @@ a{
     display: flex;
     justify-content: space-around;
 }
+.conteiner6{
+    width: 100%;
+    height: 800px;
+}
+.asist6{
+    padding: 80px 170px;
+}
+.text8{
+    font-size: 70px;
+    font-weight: 650;
+}
+.knop2{
+    width: 300px;
+    height: 60px;
+    background-color: #f7f7fb;
+    border-radius: 8px;
+    padding: 10px 10px;
+    display: flex;
+}
+.text9{
+    background-color: #5454d4;
+    color: white;
+    width: 150px;
+    text-align: center;
+    height: 40px;
+    padding-top: 20px;
+    border-radius: 8px;
+}
+.text10{
+    border-radius: 8px;
+    width: 150px;
+    text-align: center;
+    height: 40px;
+    padding-top: 20px;
+}
+.flex7{
+    display: flex;
+    justify-content: space-between;
+}
+.knop3{
+    width: 300px;
+    height: 400px;
+    background-color: #f7f7fb;
+    border-radius: 9px;
+}
+.text11{
+    text-align: center;
+    padding-top: 20px;
+    color: grey;
+    font-size: 20px;
+}
+.text12{
+    font-size: 70px;
+    text-align: center;
+    font-weight: 700;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.text13{
+    color: grey;
+    line-height: 40px;
+    text-align: center;
+    margin-top: 50px;
+}
+.btn3{
+    padding: 20px 90px;
+    margin-left: 20px;
+    border: none;
+    background-color: white;
+    font-weight: 700;
+    font-size: 14px;
+    color: #5454d4;
+}
+.knop4{
+    width: 400px;
+    height: 500px;
+    background-color: #ff7143;
+    border-radius: 9px;
+}
+.text14{
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    padding-top: 60px;
+}
+.text15{
+    color: white;
+    font-size: 50px;
+    padding-top: 4px;
+    text-align: center;
+    font-weight: 700;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.text16{
+    color: white; 
+    line-height: 40px;
+    text-align: center;
+    margin-top: 50px;
+}
+.btn4{
+    padding: 20px 90px;
+    margin-left: 20px;
+    border: none;
+    background-color: #9f3919;
+    font-weight: 700;
+    font-size: 14px;
+    color: white;
+    margin-left: 70px;
+    margin-top: 50px;
+}
+.flex8{
+    margin-top: 60px;
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+}
