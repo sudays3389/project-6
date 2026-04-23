@@ -1,0 +1,42 @@
+*{
+    font-family: sans-serif;
+    margin: 0;
+}
+.conteiner1{
+    width: 100%;
+    height: 100px;
+}
+.asist1{
+    padding: 20px 100px;
+}
+ul{
+    list-style: none;
+    display: flex;
+    gap: 70px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.a2{
+    color: grey;
+}
+.a1{
+    border-bottom: 2px solid blue;
+    padding-bottom: 10px;
+}
+.btn1{
+    color: white;
+    background-color: orangered;
+    padding: 20px 60px;
+    border: none;
+    border-radius: 8px; 
+}
+.flex1{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.img1{
+    width: 300px;
+}
