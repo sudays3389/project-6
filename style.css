@@ -5,6 +5,7 @@
 .conteiner1{
     width: 100%;
     height: 100px;
+    position: fixed;
 }
 .asist1{
     padding: 20px 100px;
@@ -31,6 +32,8 @@ a{
     padding: 20px 60px;
     border: none;
     border-radius: 8px; 
+    font-size: 20px;
+    font-weight: 600;
 }
 .flex1{
     display: flex;
@@ -39,4 +42,50 @@ a{
 }
 .img1{
     width: 300px;
+}
+.conteiner2{
+    width: 100%;
+    height: 800px;
+}
+.asist2{
+    padding: 150px 250px;
+}
+.text1{
+    font-size: 80px;
+    margin-top: 90px;
+}
+.text2{
+    font-size: 20px;
+    color: grey;
+    margin-top: 30px;
+    line-height: 30px;
+}
+.btn2{
+     color: white;
+    background-color: blue;
+    margin-top: 30px;
+    padding: 20px 60px;
+    font-size: 20px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px; 
+}
+.img2{
+    position: absolute;
+    z-index: -1;
+    top: 270px;
+    right: 450px;
+}
+.img3{
+    position: absolute;
+    left: 860px;
+}
+.flex3{
+    display: flex;
+    justify-content: space-between;
+}
+.img4{
+    position: absolute; 
+    bottom: 140px;
+    right: 400px;   
 }
