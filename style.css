@@ -5,7 +5,6 @@
 .conteiner1{
     width: 100%;
     height: 100px;
-    position: fixed;
 }
 .asist1{
     padding: 20px 100px;
@@ -92,4 +91,41 @@ a{
 .img5{
     margin-top: 70px;
     margin-left: 150px;
+}
+.conteiner3{
+    width: 100%;
+    height: 800px;
+}
+.asist3{
+    padding: 80px 170px;
+}
+.flex4{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 100px;
+}
+.img7{
+    position: relative;
+    left: 100px;
+}
+.img6{
+    position: relative;
+    left: 90px;
+    bottom: 150px;
+}
+.text3{
+    font-size: 60px;
+    margin-top: 90px;
+}
+.text4{
+    font-size: 17px;
+    color: grey;
+    margin-top: 30px;
+    line-height: 30px;
+}
+.text5{
+    color: #5454d4;
+    margin-top: 30px;
+    font-weight: 650;
 }
