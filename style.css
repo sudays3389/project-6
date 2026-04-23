@@ -129,3 +129,51 @@ a{
     margin-top: 30px;
     font-weight: 650;
 }
+.conteiner4{
+    width: 100%;
+    height: 800px;
+}
+.asist4{
+    padding: 80px 170px;
+}
+.img8{
+    position: relative;
+}
+.img9{
+    bottom: 150px;
+    right: 185px;
+    z-index: -1;
+    position: relative;
+}
+.flex5{
+    display: flex;
+    justify-content: space-evenly;
+}
+.conteiner5{
+    width: 100%;
+    height: 500px;
+}
+.asist5{
+    padding: 80px 170px;
+}
+.text6{
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    text-align: center;
+}
+.img10{
+    margin-left: 50px;
+}
+.text7{
+    color: grey;
+    text-align: center;
+}
+.knop1{
+    width: 380px;
+    height: 300px;
+}
+.flex6{
+    display: flex;
+    justify-content: space-around;
+}
